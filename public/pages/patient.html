@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaspathiri | Patient Portal</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<header>
+  <a href="/pages/patient.html" class="brand">
+    <div class="brand-mark">+</div>
+    <div>
+      <h1>Aaspathiri</h1>
+      <span>Patient Care Portal</span>
+    </div>
+  </a>
+  <div class="header-actions">
+    <span class="badge badge-warn hidden" id="offlineQueueBadge"></span>
+    <div class="user-chip" id="userBadge"></div>
+    <button class="btn btn-outline btn-sm" onclick="logout()">Sign Out</button>
+  </div>
+</header>
+
+<main class="container">
+  <div class="nav-pills">
+    <button class="nav-pill active" data-tab="history">Medical Reports & Queue Token</button>
+    <button class="nav-pill" data-tab="doctors">Available Doctors</button>
+    <button class="nav-pill" data-tab="book">Book Doctor Visit</button>
+    <button class="nav-pill" data-tab="lab">Book Diagnostic Test</button>
+  </div>
+  <div id="patientContent"></div>
+</main>
+
+<script src="/js/api.js"></script>
+<script src="/js/patient.js"></script>
+</body>
+</html>

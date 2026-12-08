@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaspathiri | Sign In</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<header>
+  <a href="/index.html" class="brand">
+    <div class="brand-mark">+</div>
+    <div>
+      <h1>Aaspathiri</h1>
+      <span>Trinco Road, Batticaloa</span>
+    </div>
+  </a>
+</header>
+
+<main class="auth-wrapper">
+  <div class="auth-banner">
+    <h2>Aaspathiri Clinical Portal</h2>
+    <p>Batticaloa, Sri Lanka</p>
+  </div>
+  <div class="auth-tabs">
+    <button class="auth-tab active" id="tabLogin" type="button">Sign In</button>
+    <button class="auth-tab" id="tabRegister" type="button">Patient Registration</button>
+  </div>
+  <div class="auth-body">
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="loginEmail">Email Address</label>
+        <input type="email" id="loginEmail" required />
+      </div>
+      <div class="form-group">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" required />
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Sign In</button>
+    </form>
+
+    <form id="registerForm" class="hidden">
+      <div class="form-group">
+        <label for="regName">Full Name</label>
+        <input type="text" id="regName" required />
+      </div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" required />
+        </div>
+        <div class="form-group">
+          <label for="regPhone">Phone</label>
+          <input type="text" id="regPhone" required />
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label for="regDob">Date of Birth</label>
+          <input type="date" id="regDob" required />
+        </div>
+        <div class="form-group">
+          <label for="regBlood">Blood Group</label>
+          <select id="regBlood">
+            <option>O+</option><option>O-</option><option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option><option>AB+</option><option>AB-</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="regAllergies">Known Drug / Food Allergies</label>
+        <input type="text" id="regAllergies" value="None known" required />
+      </div>
+      <div class="form-group">
+        <label for="regAddress">Address</label>
+        <input type="text" id="regAddress" required />
+      </div>
+      <div class="form-group">
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword" minlength="6" required />
+      </div>
+      <button type="submit" class="btn btn-green" style="width:100%; justify-content:center;">Register Patient Account</button>
+    </form>
+  </div>
+</main>
+
+<script src="/js/api.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

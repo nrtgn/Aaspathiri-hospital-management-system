@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaspathiri | Administration Portal</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<header>
+  <a href="/pages/admin.html" class="brand">
+    <div class="brand-mark">+</div>
+    <div>
+      <h1>Aaspathiri</h1>
+      <span>Hospital Administration & Operations</span>
+    </div>
+  </a>
+  <div class="header-actions">
+    <span class="badge badge-warn hidden" id="offlineQueueBadge"></span>
+    <div class="user-chip" id="userBadge"></div>
+    <button class="btn btn-outline btn-sm" onclick="logout()">Sign Out</button>
+  </div>
+</header>
+
+<main class="container">
+  <div class="nav-pills">
+    <button class="nav-pill active" data-tab="triage">Live Queue & Emergency Triage</button>
+    <button class="nav-pill" data-tab="doctors">Doctors & Access Control</button>
+    <button class="nav-pill" data-tab="lab-pharmacy">Lab Reports & Pharmacy</button>
+    <button class="nav-pill" data-tab="billing">Billing & Partial Payments</button>
+    <button class="nav-pill" data-tab="backups">Automated Backups & Audit</button>
+  </div>
+  <div id="adminContent"></div>
+</main>
+
+<script src="/js/api.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

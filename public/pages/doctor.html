@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaspathiri | Physician Portal</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+<header>
+  <a href="/pages/doctor.html" class="brand">
+    <div class="brand-mark">+</div>
+    <div>
+      <h1>Aaspathiri</h1>
+      <span>Physician Clinical Workspace</span>
+    </div>
+  </a>
+  <div class="header-actions">
+    <span class="badge badge-warn hidden" id="offlineQueueBadge"></span>
+    <div class="user-chip" id="userBadge"></div>
+    <button class="btn btn-outline btn-sm" onclick="logout()">Sign Out</button>
+  </div>
+</header>
+
+<main class="container">
+  <div class="nav-pills" id="docNav">
+    <button class="nav-pill active" data-tab="queue">Live Consultation Queue</button>
+    <button class="nav-pill" data-tab="patients">My Patients</button>
+    <button class="nav-pill hidden" id="tabAllPatients" data-tab="all-patients">Hospital-Wide Patients</button>
+    <button class="nav-pill" data-tab="password">Change Password</button>
+  </div>
+  <div id="doctorContent"></div>
+</main>
+
+<div id="clinicalModal" class="modal-backdrop hidden">
+  <div class="modal">
+    <div class="card-header">
+      <h3>Consultation & Prescription</h3>
+      <button class="btn btn-outline btn-sm" id="closeModalBtn" type="button">Close</button>
+    </div>
+    <div id="modalAllergyAlert" class="allergy-alert hidden"></div>
+    <form id="clinicalForm">
+      <input type="hidden" id="editApptId" />
+      <input type="hidden" id="editApptVersion" />
+      <div class="form-group">
+        <label>Queue Status</label>
+        <select id="editApptStatus">
+          <option value="Waiting">Waiting</option>
+          <option value="In-Consultation">In-Consultation</option>
+          <option value="Completed">Completed</option>
+          <option value="Cancelled">Cancelled</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Diagnosis</label><input type="text" id="editDiagnosis" required /></div>
+      <div class="form-group"><label>Prescription</label><textarea id="editPrescription" rows="3" required></textarea></div>
+      <div class="form-group"><label>Clinical Notes</label><textarea id="editNotes" rows="2"></textarea></div>
+      <button type="submit" class="btn btn-green" style="width:100%; justify-content:center;">Save Consultation</button>
+    </form>
+  </div>
+</div>
+
+<script src="/js/api.js"></script>
+<script src="/js/doctor.js"></script>
+</body>
+</html>
