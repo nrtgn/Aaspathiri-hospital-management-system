@@ -135,6 +135,6 @@ Aaspathiri_HMS_Modular_v3/
 | **Doctor (Extended)** | `dr.kayalvizhi@aaspathiri.com` | `doctor123` | Cross-patient record access pre-enabled | 
 | **Patient** | `kavitha@patient.com` | `patient123` | Sample patient profile (self-signup also available) | 
 
-## 📈 Future Scalability
+## Future Scalability
 
 While SQLite provides zero-configuration reliability, high read throughput, and resilient single-node backups for small-to-medium clinics, the modular data layer can be migrated to **PostgreSQL** alongside inpatient ward (IPD) modules when scaling to large multi-branch hospitals.
