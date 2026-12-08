@@ -1,4 +1,4 @@
-# Aaspathiri — Hospital Management System
+# Aaspathiri - Hospital Management System
 
 **Modular Role-Based Clinical, Outpatient (OPD) & Diagnostic Management Platform**
 
@@ -6,7 +6,7 @@
 
 ## Overview
 
-**Aaspathiri** is a full-stack Hospital Management System engineered for small-to-medium private hospitals, polyclinics, and outpatient (OPD) care centers—especially in environments where internet connectivity can fluctuate.
+**Aaspathiri** is a full-stack Hospital Management System engineered for small-to-medium private hospitals, polyclinics, and outpatient (OPD) care centers especially in environments where internet connectivity can fluctuate.
 
 Built with a clean **modular multi-page architecture**, it separates HTML portals, stylesheets, client-side scripts, Express route controllers, middleware, and SQLite database layers for **Administrators**, **Physicians (Doctors)**, and **Patients**.
 
