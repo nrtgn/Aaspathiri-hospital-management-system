@@ -1,18 +1,18 @@
-# 🏥 Aaspathiri — Hospital Management System
+# Aaspathiri — Hospital Management System
 
 **Modular Role-Based Clinical, Outpatient (OPD) & Diagnostic Management Platform**
 
-*Designed for Small-to-Medium Clinics & Hospitals in Batticaloa, Sri Lanka*
+*Designed for Small-to-Medium Clinics & Hospitals in Sri Lanka*
 
-## 📖 Overview
+## Overview
 
 **Aaspathiri** is a full-stack Hospital Management System engineered for small-to-medium private hospitals, polyclinics, and outpatient (OPD) care centers—especially in environments where internet connectivity can fluctuate.
 
 Built with a clean **modular multi-page architecture**, it separates HTML portals, stylesheets, client-side scripts, Express route controllers, middleware, and SQLite database layers for **Administrators**, **Physicians (Doctors)**, and **Patients**.
 
-## ✨ Key Features
+## Key Features
 
-### 👤 Patient Portal (`/pages/patient.html`)
+### Patient Portal (`/pages/patient.html`)
 
 * **Self-Service Registration:** Patients register their own accounts with demographic details, blood group, and allergy notes.
 
@@ -20,7 +20,7 @@ Built with a clean **modular multi-page architecture**, it separates HTML portal
 
 * **Medical History & Printable Reports:** View past diagnoses, prescriptions, lab results, and export printable/PDF clinical summaries.
 
-### 🩺 Physician Portal (`/pages/doctor.html`)
+### Physician Portal (`/pages/doctor.html`)
 
 * **Admin-Provisioned Accounts & Self-Service Password Update:** Doctors sign in using credentials issued by the Admin and can securely change their own passwords.
 
@@ -28,7 +28,7 @@ Built with a clean **modular multi-page architecture**, it separates HTML portal
 
 * **Controlled Cross-Patient Access:** Doctors view their assigned patients by default, with hospital-wide patient record access unlocked only when explicitly authorized by the Admin.
 
-### 🛡️ Administrator Portal (`/pages/admin.html`)
+### Administrator Portal (`/pages/admin.html`)
 
 * **Physician Governance:** Create doctor accounts, toggle active status, and grant/revoke cross-patient record access.
 
@@ -38,7 +38,7 @@ Built with a clean **modular multi-page architecture**, it separates HTML portal
 
 * **Automated Backups & Audit Trail:** Automatic point-in-time SQLite database backups, cloud snapshot sync/merge, and an immutable security/clinical audit log.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technologies | 
 | ----- | ----- | 
@@ -75,13 +75,12 @@ Aaspathiri_HMS_Modular_v3/
 ├── database.js                  # SQLite schema initialization, seeding & backup scheduler
 ├── server.js                    # Express application entry point
 ├── package.json                 # Dependencies and npm scripts
-├── .env.example                 # Environment variable configuration template
 ├── .gitignore                   # Git exclusion rules
 └── README.md                    # Project documentation
 
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -125,7 +124,7 @@ Aaspathiri_HMS_Modular_v3/
 5. **Open the application:**
    Navigate to `http://localhost:3000` in your browser. Signing in automatically routes you to `/pages/patient.html`, `/pages/doctor.html`, or `/pages/admin.html`.
 
-## 🔐 Default Portal Credentials
+## Default Portal Credentials
 
 > **Note:** Change default passwords immediately when deploying in a live clinical environment.
 
